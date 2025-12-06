@@ -1,0 +1,61 @@
+# --- Visual Studio ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache
+*.VC.db
+*.VC.opendb
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled source
+*.exe
+*.dll
+*.lib
+*.app
+*.pdb
+*.ilk
+*.obj
+*.o
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Precompiled headers
+*.pch
+*.pdb
+
+# GLFW / GLEW build artifacts
+*.exp
+*.idb
+
+# Image cache or generated files
+*.png.cache
+*.jpg.cache
+
+# Packages folder (если NuGet)
+packages/
+
+# Ignore local settings / backups
+*.orig
+*.bak
+
+# Mac / Linux junk (если будешь открывать проект там)
+.DS_Store
+Thumbs.db

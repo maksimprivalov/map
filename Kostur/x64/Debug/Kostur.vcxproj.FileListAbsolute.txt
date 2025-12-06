@@ -1,0 +1,2 @@
+C:\Users\Vuk\Documents\Vasa\Grafika\RG_V4\Kostur\x64\Debug\glew32.dll
+C:\Users\User\Desktop\RESENJEEE\Kostur\x64\Debug\glew32.dll
